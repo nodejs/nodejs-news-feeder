@@ -1,11 +1,11 @@
 {
-  "lastCheckTimestamp": 1795389010401,
+  "lastCheckTimestamp": 1795993834148,
   "reposPaginationLimit": 250,
   "releasePaginationLimit": 10,
   "commentsPaginationLimit": 100,
   "retrospective": {
-    "lastDay": "2026-10-25",
-    "nextDay": "2026-11-01"
+    "lastDay": "2026-11-22",
+    "nextDay": "2026-11-29"
   },
   "breakDelimiter": "</image>",
   "discussionsInScope": [
