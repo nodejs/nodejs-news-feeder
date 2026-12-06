@@ -8,12 +8,140 @@
     <pubDate>Tue, 13 Jun 2023 04:17:50 GMT</pubDate>
     <language>en-us</language>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
-    <lastBuildDate>Sun, 29 Nov 2026 23:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:10:00 GMT</lastBuildDate>
     <image>
       <title>Node.js News</title>
       <url>https://nodejs.org/static/images/logo-hexagon-card.png</url>
       <link>https://github.com/nodejs/nodejs-news-feeder</link>
     </image>
+    <item>
+      <title>Released nodejs/corepack v0.37.0</title>
+      <description><![CDATA[<p>Released nodejs/corepack v0.37.0 by github-actions[bot]. <a href="https://github.com/nodejs/corepack/releases/tag/v0.37.0">More details</a></p>
+]]></description>
+      <pubDate>Sat, 05 Dec 2026 16:10:00 GMT</pubDate>
+      <link>https://github.com/nodejs/corepack/releases/tag/v0.37.0</link>
+      <guid>https://github.com/nodejs/corepack/releases/tag/v0.37.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/undici v7.30.5</title>
+      <description><![CDATA[<p>Released nodejs/undici v7.30.5 by github-actions[bot]. <a href="https://github.com/nodejs/undici/releases/tag/v7.30.5">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 13:03:00 GMT</pubDate>
+      <link>https://github.com/nodejs/undici/releases/tag/v7.30.5</link>
+      <guid>https://github.com/nodejs/undici/releases/tag/v7.30.5</guid>
+    </item>
+    <item>
+      <title>Released nodejs/undici v8.14.1</title>
+      <description><![CDATA[<p>Released nodejs/undici v8.14.1 by github-actions[bot]. <a href="https://github.com/nodejs/undici/releases/tag/v8.14.1">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:38:00 GMT</pubDate>
+      <link>https://github.com/nodejs/undici/releases/tag/v8.14.1</link>
+      <guid>https://github.com/nodejs/undici/releases/tag/v8.14.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/undici v6.29.2</title>
+      <description><![CDATA[<p>Released nodejs/undici v6.29.2 by github-actions[bot]. <a href="https://github.com/nodejs/undici/releases/tag/v6.29.2">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:38:00 GMT</pubDate>
+      <link>https://github.com/nodejs/undici/releases/tag/v6.29.2</link>
+      <guid>https://github.com/nodejs/undici/releases/tag/v6.29.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/undici v7.30.4</title>
+      <description><![CDATA[<p>Released nodejs/undici v7.30.4 by github-actions[bot]. <a href="https://github.com/nodejs/undici/releases/tag/v7.30.4">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 12:37:00 GMT</pubDate>
+      <link>https://github.com/nodejs/undici/releases/tag/v7.30.4</link>
+      <guid>https://github.com/nodejs/undici/releases/tag/v7.30.4</guid>
+    </item>
+    <item>
+      <title>Released nodejs/branch-diff v4.2.1</title>
+      <description><![CDATA[<p>Released nodejs/branch-diff v4.2.1 by github-actions[bot]. <a href="https://github.com/nodejs/branch-diff/releases/tag/v4.2.1">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:32:00 GMT</pubDate>
+      <link>https://github.com/nodejs/branch-diff/releases/tag/v4.2.1</link>
+      <guid>https://github.com/nodejs/branch-diff/releases/tag/v4.2.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/commit-stream v3.0.7</title>
+      <description><![CDATA[<p>Released nodejs/commit-stream v3.0.7 by github-actions[bot]. <a href="https://github.com/nodejs/commit-stream/releases/tag/v3.0.7">More details</a></p>
+]]></description>
+      <pubDate>Fri, 04 Dec 2026 09:32:00 GMT</pubDate>
+      <link>https://github.com/nodejs/commit-stream/releases/tag/v3.0.7</link>
+      <guid>https://github.com/nodejs/commit-stream/releases/tag/v3.0.7</guid>
+    </item>
+    <item>
+      <title>Released nodejs/llhttp release/v9.5.0</title>
+      <description><![CDATA[<p>Released nodejs/llhttp release/v9.5.0 by ShogunPanda. <a href="https://github.com/nodejs/llhttp/releases/tag/release/v9.5.0">More details</a></p>
+]]></description>
+      <pubDate>Thu, 03 Dec 2026 06:39:00 GMT</pubDate>
+      <link>https://github.com/nodejs/llhttp/releases/tag/release/v9.5.0</link>
+      <guid>https://github.com/nodejs/llhttp/releases/tag/release/v9.5.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/undici v7.30.3</title>
+      <description><![CDATA[<p>Released nodejs/undici v7.30.3 by github-actions[bot]. <a href="https://github.com/nodejs/undici/releases/tag/v7.30.3">More details</a></p>
+]]></description>
+      <pubDate>Wed, 02 Dec 2026 07:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/undici/releases/tag/v7.30.3</link>
+      <guid>https://github.com/nodejs/undici/releases/tag/v7.30.3</guid>
+    </item>
+    <item>
+      <title>Released nodejs/nodejs-dist-indexer v1.10.3</title>
+      <description><![CDATA[<p>Released nodejs/nodejs-dist-indexer v1.10.3 by github-actions[bot]. <a href="https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.3">More details</a></p>
+]]></description>
+      <pubDate>Wed, 02 Dec 2026 05:32:00 GMT</pubDate>
+      <link>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.3</link>
+      <guid>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.3</guid>
+    </item>
+    <item>
+      <title>Released nodejs/nodejs-dist-indexer v1.10.2</title>
+      <description><![CDATA[<p>Released nodejs/nodejs-dist-indexer v1.10.2 by github-actions[bot]. <a href="https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.2">More details</a></p>
+]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:36:00 GMT</pubDate>
+      <link>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.2</link>
+      <guid>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/nodejs-dist-indexer v1.10.1</title>
+      <description><![CDATA[<p>Released nodejs/nodejs-dist-indexer v1.10.1 by github-actions[bot]. <a href="https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.1">More details</a></p>
+]]></description>
+      <pubDate>Tue, 01 Dec 2026 21:27:00 GMT</pubDate>
+      <link>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.1</link>
+      <guid>https://github.com/nodejs/nodejs-dist-indexer/releases/tag/v1.10.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/commit-stream v3.0.6</title>
+      <description><![CDATA[<p>Released nodejs/commit-stream v3.0.6 by github-actions[bot]. <a href="https://github.com/nodejs/commit-stream/releases/tag/v3.0.6">More details</a></p>
+]]></description>
+      <pubDate>Tue, 01 Dec 2026 08:24:00 GMT</pubDate>
+      <link>https://github.com/nodejs/commit-stream/releases/tag/v3.0.6</link>
+      <guid>https://github.com/nodejs/commit-stream/releases/tag/v3.0.6</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v26.14.0</title>
+      <description><![CDATA[<p>Released nodejs/node v26.14.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v26.14.0">More details</a></p>
+]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:07:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v26.14.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v26.14.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v24.23.0</title>
+      <description><![CDATA[<p>Released nodejs/node v24.23.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v24.23.0">More details</a></p>
+]]></description>
+      <pubDate>Mon, 30 Nov 2026 23:07:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v24.23.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v24.23.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/import-in-the-middle import-in-the-middle-v3.7.1</title>
+      <description><![CDATA[<p>Released nodejs/import-in-the-middle import-in-the-middle-v3.7.1 by github-actions[bot]. <a href="https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.1">More details</a></p>
+]]></description>
+      <pubDate>Mon, 30 Nov 2026 16:29:00 GMT</pubDate>
+      <link>https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.1</link>
+      <guid>https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.1</guid>
+    </item>
     <item>
       <title>Released nodejs/doc-kit @node-core/doc-kit@2.1.0</title>
       <description><![CDATA[<p>Released nodejs/doc-kit @node-core/doc-kit@2.1.0 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.0">More details</a></p>
@@ -61,6 +189,13 @@
       <pubDate>Sun, 29 Nov 2026 02:00:00 GMT</pubDate>
       <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.1.2</link>
       <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.1.2</guid>
+    </item>
+    <item>
+      <title>Retrospective for nodejs from 2026-11-29 to 2026-12-06</title>
+      <description><![CDATA[<p>Reporting on 25 Issues from 7 authors, 75 Pull Requests from 35 authors, and 4 Discussions from 4 authors.</p>]]></description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <link>https://github.com/cutenode/retro-weekly/blob/main/retros/2026-11-29.md</link>
+      <guid>https://github.com/cutenode/retro-weekly/blob/main/retros/2026-11-29.md</guid>
     </item>
     <item>
       <title>Released nodejs/branch-diff v4.2.0</title>
