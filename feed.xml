@@ -8,12 +8,92 @@
     <pubDate>Tue, 13 Jun 2023 04:17:50 GMT</pubDate>
     <language>en-us</language>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
-    <lastBuildDate>Sun, 06 Dec 2026 23:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:11:00 GMT</lastBuildDate>
     <image>
       <title>Node.js News</title>
       <url>https://nodejs.org/static/images/logo-hexagon-card.png</url>
       <link>https://github.com/nodejs/nodejs-news-feeder</link>
     </image>
+    <item>
+      <title>Released nodejs/changelog-maker v5.1.5</title>
+      <description><![CDATA[<p>Released nodejs/changelog-maker v5.1.5 by github-actions[bot]. <a href="https://github.com/nodejs/changelog-maker/releases/tag/v5.1.5">More details</a></p>
+]]></description>
+      <pubDate>Fri, 11 Dec 2026 22:31:00 GMT</pubDate>
+      <link>https://github.com/nodejs/changelog-maker/releases/tag/v5.1.5</link>
+      <guid>https://github.com/nodejs/changelog-maker/releases/tag/v5.1.5</guid>
+    </item>
+    <item>
+      <title>Released nodejs/import-in-the-middle import-in-the-middle-v3.7.2</title>
+      <description><![CDATA[<p>Released nodejs/import-in-the-middle import-in-the-middle-v3.7.2 by github-actions[bot]. <a href="https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.2">More details</a></p>
+]]></description>
+      <pubDate>Fri, 11 Dec 2026 16:07:00 GMT</pubDate>
+      <link>https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.2</link>
+      <guid>https://github.com/nodejs/import-in-the-middle/releases/tag/import-in-the-middle-v3.7.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/amaro v2.0.1</title>
+      <description><![CDATA[<p>Released nodejs/amaro v2.0.1 by github-actions[bot]. <a href="https://github.com/nodejs/amaro/releases/tag/v2.0.1">More details</a></p>
+]]></description>
+      <pubDate>Fri, 11 Dec 2026 15:23:00 GMT</pubDate>
+      <link>https://github.com/nodejs/amaro/releases/tag/v2.0.1</link>
+      <guid>https://github.com/nodejs/amaro/releases/tag/v2.0.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/amaro v2.0.0</title>
+      <description><![CDATA[<p>Released nodejs/amaro v2.0.0 by github-actions[bot]. <a href="https://github.com/nodejs/amaro/releases/tag/v2.0.0">More details</a></p>
+]]></description>
+      <pubDate>Fri, 11 Dec 2026 09:51:00 GMT</pubDate>
+      <link>https://github.com/nodejs/amaro/releases/tag/v2.0.0</link>
+      <guid>https://github.com/nodejs/amaro/releases/tag/v2.0.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v27.0.0-alpha.0.3.0</title>
+      <description><![CDATA[<p>Released nodejs/node v27.0.0-alpha.0.3.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v26.15.0</title>
+      <description><![CDATA[<p>Released nodejs/node v26.15.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v26.15.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 09 Dec 2026 08:56:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v26.15.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v26.15.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v24.24.0</title>
+      <description><![CDATA[<p>Released nodejs/node v24.24.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v24.24.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 09 Dec 2026 08:56:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v24.24.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v24.24.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v22.24.0</title>
+      <description><![CDATA[<p>Released nodejs/node v22.24.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v22.24.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 09 Dec 2026 08:56:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v22.24.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v22.24.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node-gyp v13.2.0</title>
+      <description><![CDATA[<p>Released nodejs/node-gyp v13.2.0 by nodejs-github-bot. <a href="https://github.com/nodejs/node-gyp/releases/tag/v13.2.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 09 Dec 2026 06:53:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node-gyp/releases/tag/v13.2.0</link>
+      <guid>https://github.com/nodejs/node-gyp/releases/tag/v13.2.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/merve v1.2.3</title>
+      <description><![CDATA[<p>Released nodejs/merve v1.2.3 by github-actions[bot]. <a href="https://github.com/nodejs/merve/releases/tag/v1.2.3">More details</a></p>
+]]></description>
+      <pubDate>Tue, 08 Dec 2026 20:01:00 GMT</pubDate>
+      <link>https://github.com/nodejs/merve/releases/tag/v1.2.3</link>
+      <guid>https://github.com/nodejs/merve/releases/tag/v1.2.3</guid>
+    </item>
     <item>
       <title>Released nodejs/corepack v0.37.0</title>
       <description><![CDATA[<p>Released nodejs/corepack v0.37.0 by github-actions[bot]. <a href="https://github.com/nodejs/corepack/releases/tag/v0.37.0">More details</a></p>
