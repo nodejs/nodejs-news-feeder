@@ -8,12 +8,124 @@
     <pubDate>Tue, 13 Jun 2023 04:17:50 GMT</pubDate>
     <language>en-us</language>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
-    <lastBuildDate>Sun, 13 Dec 2026 23:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:10:00 GMT</lastBuildDate>
     <image>
       <title>Node.js News</title>
       <url>https://nodejs.org/static/images/logo-hexagon-card.png</url>
       <link>https://github.com/nodejs/nodejs-news-feeder</link>
     </image>
+    <item>
+      <title>Released nodejs/merve v1.2.4</title>
+      <description><![CDATA[<p>Released nodejs/merve v1.2.4 by github-actions[bot]. <a href="https://github.com/nodejs/merve/releases/tag/v1.2.4">More details</a></p>
+]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/merve/releases/tag/v1.2.4</link>
+      <guid>https://github.com/nodejs/merve/releases/tag/v1.2.4</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v27.0.0-alpha.0.4.0</title>
+      <description><![CDATA[<p>Released nodejs/node v27.0.0-alpha.0.4.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0">More details</a></p>
+]]></description>
+      <pubDate>Thu, 17 Dec 2026 17:28:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v26.15.1</title>
+      <description><![CDATA[<p>Released nodejs/node v26.15.1 by RafaelGSS. <a href="https://github.com/nodejs/node/releases/tag/v26.15.1">More details</a></p>
+]]></description>
+      <pubDate>Thu, 17 Dec 2026 15:17:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v26.15.1</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v26.15.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node-core-utils v7.9.2</title>
+      <description><![CDATA[<p>Released nodejs/node-core-utils v7.9.2 by github-actions[bot]. <a href="https://github.com/nodejs/node-core-utils/releases/tag/v7.9.2">More details</a></p>
+]]></description>
+      <pubDate>Thu, 17 Dec 2026 10:27:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node-core-utils/releases/tag/v7.9.2</link>
+      <guid>https://github.com/nodejs/node-core-utils/releases/tag/v7.9.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node-core-utils v7.9.1</title>
+      <description><![CDATA[<p>Released nodejs/node-core-utils v7.9.1 by github-actions[bot]. <a href="https://github.com/nodejs/node-core-utils/releases/tag/v7.9.1">More details</a></p>
+]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:45:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node-core-utils/releases/tag/v7.9.1</link>
+      <guid>https://github.com/nodejs/node-core-utils/releases/tag/v7.9.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/gyp-next v0.23.0</title>
+      <description><![CDATA[<p>Released nodejs/gyp-next v0.23.0 by github-actions[bot]. <a href="https://github.com/nodejs/gyp-next/releases/tag/v0.23.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 16 Dec 2026 13:30:00 GMT</pubDate>
+      <link>https://github.com/nodejs/gyp-next/releases/tag/v0.23.0</link>
+      <guid>https://github.com/nodejs/gyp-next/releases/tag/v0.23.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/citgm v10.0.5</title>
+      <description><![CDATA[<p>Released nodejs/citgm v10.0.5 by github-actions[bot]. <a href="https://github.com/nodejs/citgm/releases/tag/v10.0.5">More details</a></p>
+]]></description>
+      <pubDate>Mon, 14 Dec 2026 15:01:00 GMT</pubDate>
+      <link>https://github.com/nodejs/citgm/releases/tag/v10.0.5</link>
+      <guid>https://github.com/nodejs/citgm/releases/tag/v10.0.5</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/generator-react@0.6.2</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/generator-react@0.6.2 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.2">More details</a></p>
+]]></description>
+      <pubDate>Mon, 14 Dec 2026 01:13:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.2</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @node-core/doc-kit@2.1.1</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @node-core/doc-kit@2.1.1 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.1">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.1</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @node-core/doc-kit-legacy@1.1.4</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @node-core/doc-kit-legacy@1.1.4 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit-legacy%401.1.4">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit-legacy%401.1.4</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit-legacy%401.1.4</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/typedoc@0.2.0</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/typedoc@0.2.0 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.0">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.0</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/generator-react@0.6.1</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/generator-react@0.6.1 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.1">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.1</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.6.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/core@1.4.1</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/core@1.4.1 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.4.1">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.4.1</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.4.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/cli@1.1.3</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/cli@1.1.3 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.1.3">More details</a></p>
+]]></description>
+      <pubDate>Sun, 13 Dec 2026 23:58:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.1.3</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.1.3</guid>
+    </item>
     <item>
       <title>Released nodejs/changelog-maker v5.1.5</title>
       <description><![CDATA[<p>Released nodejs/changelog-maker v5.1.5 by github-actions[bot]. <a href="https://github.com/nodejs/changelog-maker/releases/tag/v5.1.5">More details</a></p>
