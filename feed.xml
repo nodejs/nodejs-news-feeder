@@ -8,12 +8,76 @@
     <pubDate>Tue, 13 Jun 2023 04:17:50 GMT</pubDate>
     <language>en-us</language>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
-    <lastBuildDate>Mon, 21 Dec 2026 14:42:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:09:00 GMT</lastBuildDate>
     <image>
       <title>Node.js News</title>
       <url>https://nodejs.org/static/images/logo-hexagon-card.png</url>
       <link>https://github.com/nodejs/nodejs-news-feeder</link>
     </image>
+    <item>
+      <title>Released nodejs/doc-kit @node-core/doc-kit@2.1.2</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @node-core/doc-kit@2.1.2 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.2">More details</a></p>
+]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.2</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40node-core/doc-kit%402.1.2</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/typedoc@0.2.1</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/typedoc@0.2.1 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.1">More details</a></p>
+]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.1</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/typedoc%400.2.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/generator-react@0.7.0</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/generator-react@0.7.0 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.7.0">More details</a></p>
+]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.7.0</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/generator-react%400.7.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/core@1.5.0</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/core@1.5.0 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.5.0">More details</a></p>
+]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.5.0</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/core%401.5.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/doc-kit @doc-kit/cli@1.2.0</title>
+      <description><![CDATA[<p>Released nodejs/doc-kit @doc-kit/cli@1.2.0 by github-actions[bot]. <a href="https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.2.0">More details</a></p>
+]]></description>
+      <pubDate>Sat, 26 Dec 2026 09:54:00 GMT</pubDate>
+      <link>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.2.0</link>
+      <guid>https://github.com/nodejs/doc-kit/releases/tag/%40doc-kit/cli%401.2.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/igname v0.1.1</title>
+      <description><![CDATA[<p>Released nodejs/igname v0.1.1 by github-actions[bot]. <a href="https://github.com/nodejs/igname/releases/tag/v0.1.1">More details</a></p>
+]]></description>
+      <pubDate>Thu, 24 Dec 2026 14:38:00 GMT</pubDate>
+      <link>https://github.com/nodejs/igname/releases/tag/v0.1.1</link>
+      <guid>https://github.com/nodejs/igname/releases/tag/v0.1.1</guid>
+    </item>
+    <item>
+      <title>Released nodejs/igname v0.1.0</title>
+      <description><![CDATA[<p>Released nodejs/igname v0.1.0 by github-actions[bot]. <a href="https://github.com/nodejs/igname/releases/tag/v0.1.0">More details</a></p>
+]]></description>
+      <pubDate>Thu, 24 Dec 2026 14:13:00 GMT</pubDate>
+      <link>https://github.com/nodejs/igname/releases/tag/v0.1.0</link>
+      <guid>https://github.com/nodejs/igname/releases/tag/v0.1.0</guid>
+    </item>
+    <item>
+      <title>Released nodejs/node v27.0.0-alpha.0.5.0</title>
+      <description><![CDATA[<p>Released nodejs/node v27.0.0-alpha.0.5.0 by aduh95. <a href="https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0">More details</a></p>
+]]></description>
+      <pubDate>Wed, 23 Dec 2026 15:34:00 GMT</pubDate>
+      <link>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0</link>
+      <guid>https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.5.0</guid>
+    </item>
     <item>
       <title>Released nodejs/merve v1.2.4</title>
       <description><![CDATA[<p>Released nodejs/merve v1.2.4 by github-actions[bot]. <a href="https://github.com/nodejs/merve/releases/tag/v1.2.4">More details</a></p>
@@ -21,6 +85,13 @@
       <pubDate>Sun, 20 Dec 2026 21:58:00 GMT</pubDate>
       <link>https://github.com/nodejs/merve/releases/tag/v1.2.4</link>
       <guid>https://github.com/nodejs/merve/releases/tag/v1.2.4</guid>
+    </item>
+    <item>
+      <title>Retrospective for nodejs from 2026-12-20 to 2026-12-27</title>
+      <description><![CDATA[<p>Reporting on 33 Issues from 14 authors, 67 Pull Requests from 37 authors, and 6 Discussions from 6 authors.</p>]]></description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <link>https://github.com/cutenode/retro-weekly/blob/main/retros/2026-12-20.md</link>
+      <guid>https://github.com/cutenode/retro-weekly/blob/main/retros/2026-12-20.md</guid>
     </item>
     <item>
       <title>Released nodejs/node v27.0.0-alpha.0.4.0</title>
